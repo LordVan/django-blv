@@ -1,0 +1,14 @@
+o,üprt ps. sys. sote
+
+# for testing only
+def application(environ, start_response):
+    status = '200 OK'
+    output = b'Hello World'
+
+    response_headers = [('Content-type', 'text/plain'),
+                        ('Content-Length', str(len(output)))]
+    start_response(status, response_headers)
+
+#    print >> sys.stderr, "Mezzanine WSGI log"
+
+    return [output]

@@ -1,0 +1,148 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2018-06-21 20:32+0200\n"
+"PO-Revision-Date: 2018-07-12 13:31+0200\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: blechlagerverwaltung/settings.py:133
+msgid "German"
+msgstr "Deutsch"
+
+#: blechlagerverwaltung/settings.py:134
+msgid "English"
+msgstr "Englisch"
+
+#: blv/admin.py:17 blv/models.py:103
+msgid "sheet length"
+msgstr "Blech Länge"
+
+#: blv/admin.py:22 blv/admin.py:45
+msgid " >= 500 mm"
+msgstr " >= 500 mm"
+
+#: blv/admin.py:23 blv/admin.py:46
+msgid " >= 1000 mm"
+msgstr " >= 1000 mm"
+
+#: blv/admin.py:24 blv/admin.py:47
+msgid " >= 1500 mm"
+msgstr " >= 1500 mm"
+
+#: blv/admin.py:25 blv/admin.py:48
+msgid " >= 2000 mm"
+msgstr " >= 2000 mm"
+
+#: blv/admin.py:26 blv/admin.py:49
+msgid " >= 2500 mm"
+msgstr " >= 2500 mm"
+
+#: blv/admin.py:27 blv/admin.py:50
+msgid " >= 3000 mm"
+msgstr " >= 3000 mm"
+
+#: blv/admin.py:40
+msgid "sheet_width"
+msgstr "Blech Breite"
+
+#: blv/admin.py:63
+msgid "Blechlagerverwaltung Admin"
+msgstr "Blechlager Verwaltung Admin"
+
+#: blv/models.py:9 blv/models.py:47
+msgid "name"
+msgstr "Name"
+
+#: blv/models.py:12 blv/models.py:50 blv/models.py:94
+msgid "comment"
+msgstr "Kommentar"
+
+#: blv/models.py:17 blv/models.py:55 blv/models.py:114
+msgid "image"
+msgstr "Bild"
+
+#: blv/models.py:24
+msgid "location parent"
+msgstr "Übergeordneter Lagerort"
+
+#: blv/models.py:28 blv/models.py:69 blv/models.py:121
+msgid "created by"
+msgstr "Erstellt von"
+
+#: blv/models.py:31 blv/models.py:66 blv/models.py:117
+msgid "created date & time"
+msgstr "Erstelldatum & Zeit"
+
+#: blv/models.py:37 blv/models.py:87
+msgid "location"
+msgstr "Lagerort"
+
+#: blv/models.py:38
+#, fuzzy
+#| msgid "location"
+msgid "locations"
+msgstr "Lagerort"
+
+#: blv/models.py:62
+msgid "material parent"
+msgstr "Übergeordnetes Material"
+
+#: blv/models.py:75 blv/models.py:91
+msgid "material"
+msgstr "Material"
+
+#: blv/models.py:76
+#, fuzzy
+#| msgid "material"
+msgid "Materials"
+msgstr "Material"
+
+#: blv/models.py:98
+msgid "plat number"
+msgstr "Platinen Nummer"
+
+#: blv/models.py:101
+msgid "number of sheets"
+msgstr "Anzahl Bleche"
+
+#: blv/models.py:105
+msgid "sheet width"
+msgstr "Blech Breite"
+
+#: blv/models.py:109
+msgid "sheet thickness"
+msgstr "Bleckstärke"
+
+#: blv/models.py:128
+msgid "metal sheet"
+msgstr "Blech"
+
+#: blv/models.py:129
+msgid "metal sheets"
+msgstr "Bleche"
+
+#: blv/templates/sheet_change_list_results.html:17
+msgid "Remove from sorting"
+msgstr "Aus der Sortierung entfernen"
+
+#: blv/templates/sheet_change_list_results.html:18
+#, python-format
+msgid "Sorting priority: %(priority_number)s"
+msgstr "Sortierreihenfolge: %(priority_number)s"
+
+#: blv/templates/sheet_change_list_results.html:19
+msgid "Toggle sorting"
+msgstr "Sortierung umschalten"

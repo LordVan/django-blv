@@ -1,0 +1,134 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2018-07-12 13:30+0200\n"
+"PO-Revision-Date: 2018-07-11 14:15+0200\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: blv/admin.py:53 blv/models.py:110
+msgid "sheet length"
+msgstr "Blech Länge"
+
+#: blv/admin.py:58 blv/admin.py:81
+msgid " >= 500 mm"
+msgstr ""
+
+#: blv/admin.py:59 blv/admin.py:82
+msgid " >= 1000 mm"
+msgstr ""
+
+#: blv/admin.py:60 blv/admin.py:83
+msgid " >= 1500 mm"
+msgstr ""
+
+#: blv/admin.py:61 blv/admin.py:84
+msgid " >= 2000 mm"
+msgstr ""
+
+#: blv/admin.py:62 blv/admin.py:85
+msgid " >= 2500 mm"
+msgstr ""
+
+#: blv/admin.py:63 blv/admin.py:86
+msgid " >= 3000 mm"
+msgstr ""
+
+#: blv/admin.py:76
+msgid "sheet_width"
+msgstr "Blech Breite"
+
+#: blv/admin.py:137 blv/admin.py:138 blv/admin.py:139
+#, fuzzy
+#| msgid "Blechlagerverwaltung Admin"
+msgid "Blechlagerverwaltung"
+msgstr "Blechlagerverwaltung"
+
+#: blv/models.py:11 blv/models.py:50
+msgid "name"
+msgstr "Name"
+
+#: blv/models.py:14 blv/models.py:53 blv/models.py:98
+msgid "comment"
+msgstr "Kommentar"
+
+#: blv/models.py:19 blv/models.py:58 blv/models.py:122 blv/models.py:129
+#: blv/models.py:137
+msgid "image"
+msgstr "Bild"
+
+#: blv/models.py:26
+msgid "location parent"
+msgstr "Übergeordneter Lagerort"
+
+#: blv/models.py:40 blv/models.py:91
+msgid "location"
+msgstr "Lagerort"
+
+#: blv/models.py:41
+msgid "locations"
+msgstr "Lagerorte"
+
+#: blv/models.py:65
+msgid "material parent"
+msgstr "Übergeordnetes Material"
+
+#: blv/models.py:79 blv/models.py:95
+msgid "material"
+msgstr "Material"
+
+#: blv/models.py:80
+msgid "Materials"
+msgstr "Materialien"
+
+#: blv/models.py:104
+msgid "plat number"
+msgstr "Platinennummer"
+
+#: blv/models.py:108
+msgid "number of sheets"
+msgstr "Blechanzahl"
+
+#: blv/models.py:111
+msgid "brush direction"
+msgstr "Schliffrichtung"
+
+#: blv/models.py:113
+msgid "sheet width"
+msgstr "Blech Breite"
+
+#: blv/models.py:117
+msgid "sheet thickness"
+msgstr "Bleckstärke"
+
+#: blv/models.py:158
+msgid "metal sheet"
+msgstr "Blech"
+
+#: blv/models.py:159
+msgid "metal sheets"
+msgstr "Bleche"
+
+#: blv/templates/sheet_change_list_results.html:17
+msgid "Remove from sorting"
+msgstr "Aus Sortierung entfernen"
+
+#: blv/templates/sheet_change_list_results.html:18
+#, python-format
+msgid "Sorting priority: %(priority_number)s"
+msgstr "Sortierreihenfolge: %(priority_number)s"
+
+#: blv/templates/sheet_change_list_results.html:19
+msgid "Toggle sorting"
+msgstr "Sortierung umschalten"

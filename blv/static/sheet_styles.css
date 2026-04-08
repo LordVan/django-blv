@@ -1,0 +1,23 @@
+td.field-size_x {
+    font-weight: bold;
+    text-align: right;
+    width: 100px;
+}
+
+td.field-size_y {
+    font-weight: bold;
+    text-align: right;
+    width: 100px;
+}
+
+td.field-thickness {
+    font-weight: bold;
+    text-align: right;
+    width: 100px;
+}
+
+td.field-count {
+    font-weight: bold;
+    text-align: right;
+    width: 100px;
+}

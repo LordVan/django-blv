@@ -1,0 +1,76 @@
+<html>
+  <head>
+    <title>{{ title }}</title>
+    <style>
+      @media print {
+      .no-print, .no-print * {
+      display: none !important;
+      }
+      td { font-size: 0.4cm; }
+      }
+      th, td { padding: 5px; }
+    </style>
+    <script type="text/javascript">
+      function search_sheets() {
+      var mats = document.getElementById("mat");
+      var mid = mats.options[mats.selectedIndex].value;
+      var locs = document.getElementById("loc");
+      var lid = locs.options[locs.selectedIndex].value;
+      var thick = document.getElementById("thick").value * 100;
+      var size_x = document.getElementById("size_x").value;
+      var size_y = document.getElementById("size_y").value;
+      var dst="{{ base_url }}/print/material/" + mid + "/thickness/" + thick + "/location/" + lid + "/size_x/" + size_x + "/size_y/" + size_y;
+      window.location = dst;
+      }
+    </script>
+  </head>
+  <body>
+    <h1>{{ title }}</h1>
+    <div class="no-print">
+      <hr />
+      Material: 
+      <select id="mat" name="mat">
+	<option value="0"></option>
+	{% for mat in mats %}<option value="{{ mat.id }}" {% if cur_mid == mat.id %}selected="selected"{% endif %}>{{ mat.name }}</option>{% endfor %}
+      </select>
+      Materialstärke:
+      <input id="thick" name="thick" type="number" min="0" step="0.01" {% if cur_thick > 0 %} value="{{ cur_thick }}" {% endif %} />
+      Lagerort:
+      <select id="loc" name="loc">
+	<option value="0"></option>
+	{% for loc in locs %}<option value="{{ loc.id }}" {% if cur_lid == loc.id %}selected="selected"{% endif %}>{{ loc.name }}</option>{% endfor %}
+      </select>
+      Länge (min):
+      <input id="size_x" name="size_x" type="number" min="0" step="1" value="{{ size_x }}" />
+      Breite (min):
+      <input id="size_y" name="size_y" type="number" min="0" step="1" value="{{ size_y }}" />
+      <button id="search_submit" onclick="search_sheets()">Suchen</button><br /><hr />
+      </div>
+    {% block content %}
+    <table border="1">
+      <tr>
+	<th>Material</th>
+	<th>Lagerort</th>
+	<th>Dicke</th>
+	<th>Länge</th>
+	<th>Breite</th>
+	<th>Anzahl</th>
+	<th>Kommentar</th>
+	<th>Bild</th>
+      </tr>
+      {% for sheet in sheets %}
+      <tr>
+	<td>{{ sheet.material }}</td>
+	<td>{{ sheet.location }}</td>
+	<td style="text-align: right;">{{ sheet.thickness }}</td>
+	<td style="text-align: right;">{{ sheet.size_x }}</td>
+	<td style="text-align: right;">{{ sheet.size_y }}</td>
+	<td style="text-align: right;">{{ sheet.count }}</td>
+	<td>{{ sheet.comment }}</td>
+	<td>{% if sheet.pic %}Bild vorhanden{% endif %}</td>
+      </tr>
+      {% endfor %}
+    </table>
+    {% endblock %} 
+  </body>
+</html>

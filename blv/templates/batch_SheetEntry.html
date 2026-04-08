@@ -1,0 +1,43 @@
+<html>
+  <head>
+    <tilte>Mehrfacheingabe Blech</title>
+    <style>
+      @media print {
+      .no-print, .no-print * {
+      display: none !important;
+      }
+      td { font-size: 0.4cm; }
+      }
+      th, td { padding: 5px; }
+    </style>
+    <script type="text/javascript">
+      function search_sheets() {
+      var mats = document.getElementById("mat");
+      var mid = mats.options[mats.selectedIndex].value;
+      var locs = document.getElementById("loc");
+      var lid = locs.options[locs.selectedIndex].value;
+      var thick = document.getElementById("thick").value * 100;
+      var size_x = document.getElementById("size_x").value;
+      var size_y = document.getElementById("size_y").value;
+      var dst="{{ base_url }}/print/material/" + mid + "/thickness/" + thick + "/location/" + lid + "/size_x/" + size_x + "/size_y/" + size_y;
+      window.location = dst;
+      }
+    </script>
+  </head>
+  <body>
+    <h1>Mehrfacheingabe Blech</h1>
+    Material:
+    <select id="mat" name="mat">
+      <option value="0"></option>
+      {% for mat in mats %}<option value="{{ mat.id }}" {% if cur_mid == mat.id %}selected="selected"{% endif %}>{{ mat.name }}</option>{% endfor %}
+    </select>
+    Materialstärke:
+    <input id="thick" name="thick" type="number" min="0" step="0.01" value="0.0" />
+    Lagerort:
+    <select id="loc" name="loc">
+      <option value="0"></option>
+      {% for loc in locs %}<option value="{{ loc.id }}" {% if cur_lid == loc.id %}selected="selected"{% endif %}>{{ loc.name }}</option>{% endfor %}
+    </select>
+    
+  </body>
+</html>
